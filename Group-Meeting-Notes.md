@@ -21,4 +21,4 @@ We decided that we will probably need the following classes:
  * Object
 
 ###White Board###
-![](https://drive.google.com/file/d/0BxSKxmok92wyZlNoeE81WThycDg/view?usp=sharing)
+![](https://lh4.googleusercontent.com/kxzodDX4bqma-B-rmZPMbY51mzC1j4jZ0zc5ZT1ohv7v6A8nNS-tPdbei8GeZAhbuS4ez_TqUJn_eIo=w1920-h950-rw)
