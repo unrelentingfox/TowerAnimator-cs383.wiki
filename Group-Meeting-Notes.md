@@ -21,7 +21,7 @@ We decided that we will probably need the following classes:
  * Object
 
 ###White Board###
-![](https://lh4.googleusercontent.com/kxzodDX4bqma-B-rmZPMbY51mzC1j4jZ0zc5ZT1ohv7v6A8nNS-tPdbei8GeZAhbuS4ez_TqUJn_eIo=w1920-h950-rw)
+![](https://drive.google.com/uc?export=download&id=0BxSKxmok92wyZlNoeE81WThycDg)
 
 #11/07/2016#
 We decided to meet on Monday instead of Tuesday since Bolden was not in class.
@@ -86,4 +86,6 @@ Here are all the tasks from that google doc with peoples names in (parenthesis) 
  * Possibly make it based upon which window is currently selected
  * Ctrl+ <button> type hotkeys
 
+###White Board###
+![](https://drive.google.com/uc?export=download&id=0BxSKxmok92wyOWxKWG5ST212TFU)
 
