@@ -21,7 +21,7 @@ We decided that we will probably need the following classes:
  * Object
 
 ###White Board###
-![](https://drive.google.com/uc?export=download&id=0BxSKxmok92wyZlNoeE81WThycDg)
+![](https://drive.google.com/uc?export=view&id=0BxSKxmok92wyZlNoeE81WThycDg)
 
 #11/07/2016#
 We decided to meet on Monday instead of Tuesday since Bolden was not in class.
@@ -87,5 +87,5 @@ Here are all the tasks from that google doc with peoples names in (parenthesis) 
  * Ctrl+ <button> type hotkeys
 
 ###White Board###
-![](https://drive.google.com/uc?export=download&id=0BxSKxmok92wyOWxKWG5ST212TFU)
+![](https://drive.google.com/uc?export=view&id=0BxSKxmok92wyOWxKWG5ST212TFU)
 
