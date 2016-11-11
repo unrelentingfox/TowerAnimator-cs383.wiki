@@ -36,7 +36,7 @@
 * Doubly linked list of Frames
 
 # Timeline Operations
-* display_timeline()
+* display_timeline() (Timeline View)
  * Display certain number of frames on both sides of *currentFrame
  * Call the Frame class's method: display_frame() within a loop to populate frames for Timeline 
  * Only display the Frames that have been created (no default Frames on Timeline)
